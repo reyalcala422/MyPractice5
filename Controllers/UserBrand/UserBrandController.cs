@@ -42,16 +42,7 @@ namespace MyPractice5.Controllers.UserBrand
 
 
             //// Insert new brands
-            //foreach (var userBrandId in dto.BrandId.Distinct())
-            //{
-            //    var userBrand = new MyPractice5.Model.UserBrand
-            //    {
-            //        UserId = user.Id,
-            //        BrandId = userBrandId
-            //    };
-
-            //    _context.UserBrands.Add(userBrand);
-            //}
+          
             foreach (var userBrandId in dto.BrandId.Distinct()) {
                 var userBrand = new MyPractice5.Model.UserBrand {
                 UserId = id, BrandId = userBrandId
@@ -79,5 +70,18 @@ namespace MyPractice5.Controllers.UserBrand
             Data= result
             });
         }
+
+        [HttpGet("getUserBrand")]
+        public async Task<IActionResult> Get() {
+        var userbrand = await _context.Users
+        .Include (x => x.UserBrands)
+        .ThenInclude(x => x.Brand)
+        .Select (x=> new {x.Id, x.Firstname,x.Lastname,x.Email,
+        Brand = x.UserBrands.Select(c => new {c.Brand.Id, c.Brand.Name })
+        }).ToArrayAsync();
+
+            return Ok(userbrand);
+        }
+       
     }
 }

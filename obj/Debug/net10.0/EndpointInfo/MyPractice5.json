@@ -188,6 +188,18 @@
         }
       }
     },
+    "/api/UserBrand/getUserBrand": {
+      "get": {
+        "tags": [
+          "UserBrand"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Auth/register": {
       "post": {
         "tags": [

@@ -80,6 +80,16 @@
   },
   {
     "ContainingType": "MyPractice5.Controllers.UserBrand.UserBrandController",
+    "Method": "Get",
+    "RelativePath": "api/UserBrand/getUserBrand",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyPractice5.Controllers.UserBrand.UserBrandController",
     "Method": "Put",
     "RelativePath": "api/UserBrand/updateUserBrand/{id}",
     "HttpMethod": "PUT",
