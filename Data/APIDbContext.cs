@@ -19,6 +19,8 @@ namespace MyPractice5.Data
         public DbSet<Users> Users { get; set; }
         public DbSet<Brand> Brand { get; set; }
 
+        public DbSet<UserBrand> UserBrands { get; set; }
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
                 //User with brands

@@ -46,11 +46,14 @@ namespace MyPractice5.Migrations
                     b.Property<int>("BrandId")
                         .HasColumnType("int");
 
+                    b.Property<int>("Id")
+                        .HasColumnType("int");
+
                     b.HasKey("UserId", "BrandId");
 
                     b.HasIndex("BrandId");
 
-                    b.ToTable("UserBrand");
+                    b.ToTable("UserBrands");
                 });
 
             modelBuilder.Entity("MyPractice5.Model.Users", b =>

@@ -141,6 +141,53 @@
         }
       }
     },
+    "/api/UserBrand/updateUserBrand/{id}": {
+      "put": {
+        "tags": [
+          "UserBrand"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateUserBrandDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateUserBrandDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateUserBrandDTO"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Auth/register": {
       "post": {
         "tags": [
@@ -273,6 +320,22 @@
           }
         }
       },
+      "UpdateUserBrandDTO": {
+        "type": "object",
+        "properties": {
+          "brandId": {
+            "type": "array",
+            "items": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        }
+      },
       "WeatherForecast": {
         "type": "object",
         "properties": {
@@ -312,6 +375,9 @@
     },
     {
       "name": "Brand"
+    },
+    {
+      "name": "UserBrand"
     },
     {
       "name": "Auth"

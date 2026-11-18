@@ -168,3 +168,16 @@ C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\bin\Debug\net10.0\Mi
 C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\MyPractice5.sourcelink.json
 C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\bin\Debug\net10.0\MyPractice5.staticwebassets.runtime.json
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\bin\Debug\net10.0\MyPractice5.runtimeconfig.dev.json
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\compressed\d2hqc9dw20-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\compressed\6sun6bp67u-{0}-7g6zors6sl-7g6zors6sl.gz
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\compressed\lj2k9k07b3-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\Users\Admin\Desktop\mvc practice\MyPractice5\MyPractice5\obj\Debug\net10.0\compressed\fxq2kls63u-{0}-ysew0n4kjn-ysew0n4kjn.gz
