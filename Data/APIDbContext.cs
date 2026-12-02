@@ -20,6 +20,7 @@ namespace MyPractice5.Data
         public DbSet<Brand> Brand { get; set; }
 
         public DbSet<UserBrand> UserBrands { get; set; }
+        public DbSet<Owner> Owner { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -39,6 +40,12 @@ namespace MyPractice5.Data
                 .HasOne(x => x.Brand)
                 .WithMany(x=>x.UserBrands)
                 .HasForeignKey(x=>x.BrandId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            modelBuilder.Entity<Brand>()
+                .HasOne(b => b.Owner)
+                .WithMany(o => o.Brands)
+                .HasForeignKey(x => x.OwnerId)
                 .OnDelete(DeleteBehavior.Cascade);
 
         }
