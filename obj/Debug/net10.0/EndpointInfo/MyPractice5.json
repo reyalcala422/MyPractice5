@@ -200,6 +200,53 @@
         }
       }
     },
+    "/api/BrandOwner/{id}/brands": {
+      "put": {
+        "tags": [
+          "BrandOwner"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OwnerBrandDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OwnerBrandDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OwnerBrandDTO"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Owner": {
       "post": {
         "tags": [
@@ -395,6 +442,22 @@
           }
         }
       },
+      "OwnerBrandDTO": {
+        "type": "object",
+        "properties": {
+          "brandIds": {
+            "type": "array",
+            "items": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        }
+      },
       "RegisterDTO": {
         "type": "object",
         "properties": {
@@ -498,6 +561,9 @@
     },
     {
       "name": "UserBrand"
+    },
+    {
+      "name": "BrandOwner"
     },
     {
       "name": "Owner"
